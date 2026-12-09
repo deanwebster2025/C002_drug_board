@@ -1,7 +1,7 @@
 ﻿{
-  "lastUpdatedUtc": "2026-12-08T02:58:31.2838040Z",
-  "sourceCount": 12,
-  "itemCount": 2715,
+  "lastUpdatedUtc": "2026-12-09T00:04:35.2734702Z",
+  "sourceCount": 10,
+  "itemCount": 2716,
   "sourcesUsed": [
     "pubmed",
     "nature-biotech",
@@ -11,9 +11,7 @@
     "merck-co",
     "roche",
     "amgen",
-    "gilead",
     "moderna",
-    "fierce-biotech",
     "biopharma-dive"
   ]
 }
