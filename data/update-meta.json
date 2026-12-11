@@ -1,8 +1,9 @@
 ﻿{
-  "lastUpdatedUtc": "2026-12-10T04:07:53.1354705Z",
-  "sourceCount": 9,
-  "itemCount": 2716,
+  "lastUpdatedUtc": "2026-12-11T06:34:53.3584614Z",
+  "sourceCount": 11,
+  "itemCount": 2707,
   "sourcesUsed": [
+    "nih",
     "pubmed",
     "nature-medicine",
     "nejm",
@@ -10,6 +11,7 @@
     "merck-co",
     "roche",
     "amgen",
+    "gilead",
     "moderna",
     "biopharma-dive"
   ]
